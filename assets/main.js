@@ -5,7 +5,7 @@
   var DEFAULT_LANG = "en";
   var currentLang = DEFAULT_LANG;
 
-  var SQ_WEBAPP_URL = "https://agreeable-bush-0f1889d10.5.azurestaticapps.net/";
+  var SQ_WEBAPP_URL = "https://13.185.174.32/";
   var SQ_VIDEO_ID = "LdcyPcPV8VY";
 
   /* ---------------- i18n ---------------- */
